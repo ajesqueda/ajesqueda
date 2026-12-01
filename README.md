@@ -70,7 +70,7 @@ feeds.
 |------|---------------|
 | [garmin-health-lakehouse](https://github.com/ajesqueda/garmin-health-lakehouse) | **Featured project:** a bronze → silver → gold Databricks lakehouse over my Garmin health data, running daily, with a gold feature table for a future recovery-score model |
 | [ml-from-scratch](https://github.com/ajesqueda/ml-from-scratch) | ML math implemented from scratch and tested: MLE → least squares, vector similarity, Gaussian elimination |
-| [data-engineering-lab](https://github.com/ajesqueda/data-engineering-lab) | Data engineering concepts as runnable projects, starting with crash-safe file writes |
+| [data-engineering-lab](https://github.com/ajesqueda/data-engineering-lab) | Data engineering concepts as runnable projects. **New: [schema-starter](https://github.com/ajesqueda/data-engineering-lab/tree/main/schema-starter)**, a CLI that turns plain questions about a business into a normalized (3NF) PostgreSQL schema with constraints, deploys it in one transaction, and draws an ER diagram from the live database ([interactive page](https://ajesqueda.github.io/data-engineering-lab/schema-starter/)). Also: crash-safe file writes |
 | [ai-concepts-lab](https://github.com/ajesqueda/ai-concepts-lab) | Computer systems and AI concept demos, such as a toy CPU running the fetch-decode-execute cycle |
 | [til](https://github.com/ajesqueda/til) | Today I Learned: short notes with code, such as Java for Python developers |
 
