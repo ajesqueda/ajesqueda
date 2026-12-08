@@ -48,9 +48,9 @@ feeds.
   data, and monitoring that catches data drift before it quietly degrades a model.
 - **Correctness under failure.** Pipelines that stay correct when a job crashes
   halfway, such as atomic writes and idempotent loads.
-- **Personal data with an AI layer.** A project I want to build is a medallion pipeline
-  over my own Garmin health data (sleep, HRV, stress, training) with a model on top
-  that predicts recovery and flags unusual patterns.
+- **Personal data with an AI layer.** My medallion pipeline over my own Garmin health
+  data (sleep, HRV, stress, training) now scores my recovery every morning and sends it
+  to my phone. Next is a model on top that predicts recovery and flags unusual patterns.
 - **Understanding by rebuilding.** Implementing an algorithm from scratch and testing it
   against the library version until I can explain why it works.
 
